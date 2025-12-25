@@ -1,0 +1,369 @@
+/* ---------- GLOBAL BACKGROUND & FONT ---------- */
+body {
+  background: linear-gradient(135deg, #b2f664, #43b7db);
+  font-family: "Segoe UI", Tahoma, Arial, Helvetica, sans-serif;
+}
+
+/* ---------- TITLE ---------- */
+.title {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  margin-left: 30px;
+  margin-top: 10px;
+}
+
+.nav-link {
+  margin-right: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* ---------- DROPDOWN ---------- */
+.dropdown {
+  display: inline-block;
+  position: relative;
+}
+
+.dropbtn {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.dropbtn:hover {
+  background: #1b5e20;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: white;
+  min-width: 160px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+}
+
+.dropdown-content span {
+  display: block;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.dropdown-content span:hover {
+  background: #e8f5e9;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* ---------- FORM CARD ---------- */
+.form-wrapper,
+.container {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 30px 40px;
+  background: #b49cea;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- FORM HEADING ---------- */
+.form-wrapper h2 {
+  font-weight: 700;
+  color: #1e3d2f;
+  letter-spacing: .5px;
+}
+
+/* ---------- LABEL STYLE ---------- */
+form label {
+  font-weight: 600;
+  color: #000000;
+  margin-top: 14px;
+  display: block;
+  transition: color .25s ease;
+}
+
+form label:hover {
+  color: #0a8a3a;
+}
+
+/* ---------- INPUTS & SELECT ---------- */
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border-radius: 10px;
+  border: 1.7px solid #cbdac7;
+  outline: none;
+  font-size: 14px;
+  transition: all .25s ease;
+}
+
+/* Focus effect */
+form input:focus,
+form select:focus,
+form textarea:focus {
+  border-color: #2f8f39;
+  box-shadow: 0 0 0 2px rgba(65, 153, 86, 0.2);
+}
+
+/* ---------- RADIO & CHECKBOX ---------- */
+form input[type="radio"],
+form input[type="checkbox"] {
+  width: auto;
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+/* Change color when label hovered */
+form label:hover input[type="radio"],
+form label:hover input[type="checkbox"] {
+  accent-color: #0bf017;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* ---------- SUGGESTION SECTION ---------- */
+.suggestion-section {
+  margin-top: 20px;
+}
+
+.suggestion-section textarea {
+  width: 100%;
+  min-height: 90px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+/* ---------- BUTTONS ---------- */
+button,
+.suggestion-section button,
+form button {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 12px auto 0;
+  display: block;
+  transition: background .25s ease, transform .1s ease;
+}
+
+/* Hover */
+button:hover,
+.suggestion-section button:hover,
+form button:hover {
+  background: #1b5e20;
+  transform: translateY(-1px);
+}
+
+/* Click press effect */
+button:active,
+.suggestion-section button:active,
+form button:active {
+  transform: scale(.98);
+}
+.admin-container {
+  width: 70%;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.35);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  grid-row-gap: 16px;
+  grid-column-gap: 20px;
+  align-items: center;
+}
+
+.form-grid label {
+  font-weight: 600;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+textarea {
+  resize: none;
+  height: 70px;
+}
+
+/* Buttons */
+.btn-row {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 10px 25px;
+  border-radius: 10px;
+  border: none;
+  background: green;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.delete {
+  background: crimson;
+}
+.admin-container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 12px 20px;
+  align-items: center;
+}
+
+.form-grid label {
+  font-weight: bold;
+}
+
+.btn-row {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.green-btn, .btn {
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.delete {
+  background-color: #f44336;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .btn-row {
+    flex-direction: column;
+  }
+}
+/* ---------- GLOBAL ---------- */
+body {
+  background: linear-gradient(135deg, #b2f664, #43b7db);
+  font-family: "Segoe UI", Tahoma, Arial, Helvetica, sans-serif;
+}
+
+/* ---------- ADMIN CONTAINER ---------- */
+.admin-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.35);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+}
+
+/* ---------- FORM GRID ---------- */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 12px 20px;
+  align-items: center;
+}
+
+.form-grid label {
+  font-weight: bold;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+  font-size: 14px;
+}
+
+textarea {
+  resize: none;
+  height: 70px;
+}
+
+/* ---------- GENDER FLEX FIX (optional extra) ---------- */
+.form-grid > div[style*="display: flex"] {
+  margin-top: 4px;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn-row {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.btn,
+.green-btn {
+  padding: 10px 25px;
+  border-radius: 10px;
+  border: none;
+  background: green;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn:hover,
+.green-btn:hover {
+  transform: translateY(-1px);
+  background-color: #1b5e20;
+}
+
+.delete {
+  background: crimson;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .btn-row {
+    flex-direction: column;
+  }
+}
+
